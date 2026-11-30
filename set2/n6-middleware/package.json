@@ -1,0 +1,11 @@
+{
+  "name": "n6-middleware",
+  "version": "1.0.0",
+  "description": "Students API extended with custom middleware",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Rhamsus Joshua Cagampan",
+  "license": "ISC"
+}

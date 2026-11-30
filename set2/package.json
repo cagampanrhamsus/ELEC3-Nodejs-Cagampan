@@ -1,0 +1,11 @@
+{
+  "name": "set2-combined-server",
+  "version": "1.0.0",
+  "description": "Combined Set 2 HTTP server and students API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Rhamsus Joshua Cagampan",
+  "license": "ISC"
+}
