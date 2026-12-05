@@ -190,3 +190,5 @@ Use Postman or Thunder Client to test the five students endpoints. The server lo
 ![N6 screenshot 4](set2/n6-middleware/screenshots/ss4_n6.png)
 
 ![N6 screenshot 5](set2/n6-middleware/screenshots/ss5_n6.png)
+
+![N6 screenshot 6](set2/n6-middleware/screenshots/ss6_n6.png)
